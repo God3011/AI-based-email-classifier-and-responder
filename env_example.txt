@@ -1,0 +1,12 @@
+# Gmail API Configuration
+GMAIL_CREDENTIALS_FILE=credentials.json
+
+# OpenAI API (Optional - for advanced response generation)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Database Configuration
+DATABASE_PATH=data/email_classifier.db
+
+# Model Configuration
+USE_DISTILBERT=true
+USE_BASELINE=true
